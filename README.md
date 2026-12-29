@@ -1,39 +1,47 @@
-# Hushbell
+<p align="center">
+  <a href="https://nyawra.github.io/hushbell-game/"><img src="screenshots/preview.png" width="800" alt="Hushbell"></a>
+</p>
 
-![Hana flying at the giant cat on a star](screenshots/flight.gif)
+<h3 align="center">A small cat, a much bigger one, and a very good reason to be quiet.</h3>
 
-A precision platformer about a small cat called Hana and a much bigger one who would like to stay asleep. Three stages, made in PICO-8.
+<p align="center">
+  <b><a href="https://nyawra.github.io/hushbell-game/">▶ Play in the browser</a></b>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/nyawra/hushbell-game/releases/latest/download/hushbell-windows.zip">Windows</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/nyawra/hushbell-game/releases/latest/download/hushbell-macos.zip">macOS</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/nyawra/hushbell-game/releases/latest/download/hushbell-linux.zip">Linux</a>
+</p>
 
-**[Play in the browser](https://nyawra.github.io/hushbell-game/)** or download it for [Windows](https://github.com/nyawra/hushbell-game/releases/latest/download/hushbell-windows.zip), [macOS](https://github.com/nyawra/hushbell-game/releases/latest/download/hushbell-macos.zip) or [Linux](https://github.com/nyawra/hushbell-game/releases/latest/download/hushbell-linux.zip).
+Hushbell is a precision platformer made in PICO-8. You are Hana. The mountain behind you is a cat too, and she is asleep. Meow and she wakes up, and the room changes with her. Four stages, 29 rooms to jump through, and one flight at the end.
 
-## Controls
+| Glass Orchard | Eternal Catacombs |
+| :---: | :---: |
+| <img src="screenshots/orchard.gif" width="384" alt="Hana drops past the waking giant cat and climbs back up"> | <img src="screenshots/catacombs.gif" width="384" alt="Hana puts out the torches and crosses a dark crypt"> |
+| Meow to swap gold and silver ledges. Don't leave her awake for long, she shoots a laser. | Now the meow puts out the torches. Stay in one spot in the dark and a paw comes down for you. |
+| **Beyond the Sleep** | **Celestial Heights** |
+| <img src="screenshots/sleep.gif" width="384" alt="Hana falls asleep in midair and her dream runs on without her"> | <img src="screenshots/flight.gif" width="384" alt="Hana flies at the giant cat on a star"> |
+| Fall asleep, even in midair, and play on as your own dream. Your shadow follows. | A shoot 'em up. Try not to wake her. |
+
+## How to play
+
+Get the gold paw <img src="screenshots/key.png" width="34" align="middle" alt="gold paw">, then reach the silver one <img src="screenshots/lock.png" width="34" align="middle" alt="silver paw">. Diamonds are extra. So are the crowns, if you can find them.
 
 | Key | |
-| --- | --- |
-| ← → | move, pick a stage on the title screen |
-| Z | jump (hold for a higher one) |
-| X in the air | pounce |
-| ↓ + X in the air | dive |
-| ↑ | meow |
-| Enter | pause menu |
+| :---: | --- |
+| <kbd>←</kbd> <kbd>→</kbd> | move, pick a stage on the title screen |
+| <kbd>Z</kbd> | jump, hold it for a higher one. Next to a wall, kick off |
+| <kbd>X</kbd> | pounce, once in the air. A landing or a bounce gives it back |
+| <kbd>↓</kbd> <kbd>X</kbd> | dive, for a bigger bounce off bats and skulls |
+| <kbd>↑</kbd> | meow |
+| <kbd>Enter</kbd> | pause menu |
 
-When you bounce off a bell, let go of Z and press it again as the ring turns gold. You get a higher jump out of it, and you'll need that early on.
+**Bells:** when you bounce off one, let go of Z and press it again as the ring turns gold. Hana spins higher.
 
-In the last stage you fly with the arrows, hold Z to shoot and press X for the big meow.
+**On the star:** fly with the arrows, hold Z to shoot and press X for the big meow.
 
-## Stages
-
-| Glass Orchard | Eternal Catacombs | Celestial Heights |
-| --- | --- | --- |
-| ![Glass Orchard](screenshots/2-glass-orchard.png) | ![Eternal Catacombs](screenshots/3-eternal-catacombs.png) | ![Celestial Heights](screenshots/7-do-not-wake-her.png) |
-
-**Glass Orchard.** Meow to wake the big cat and the gold ledges turn solid. Meow again and she goes back to sleep, and you get the silver ones. Don't leave her awake for long, she shoots a laser.
-
-**Eternal Catacombs.** Now the meow also puts out the torches. If you stand still in the dark, a paw comes down for you. There are three hidden vaults.
-
-**Celestial Heights.** This one is a shoot 'em up. Try not to wake her.
-
-You can start from any stage. Best times and scores are saved, in the browser version too.
+You can start from any stage. Best times and scores are saved, in the browser version too. It also runs on phones, with buttons on the screen.
 
 ## Notes
 
