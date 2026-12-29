@@ -16,13 +16,16 @@
 
 Hushbell is a precision platformer made in PICO-8. You are Hana. The mountain behind you is a cat too, and she is asleep. Meow and she wakes up, and the room changes with her. Four stages, 29 rooms to jump through, and one flight at the end.
 
-| Glass Orchard | Eternal Catacombs |
-| :---: | :---: |
-| <img src="screenshots/orchard.gif" width="384" alt="Hana drops past the waking giant cat and climbs back up"> | <img src="screenshots/catacombs.gif" width="384" alt="Hana puts out the torches and crosses a dark crypt"> |
-| Meow to swap gold and silver ledges. Don't leave her awake for long, she shoots a laser. | Now the meow puts out the torches. Stay in one spot in the dark and a paw comes down for you. |
-| **Beyond the Sleep** | **Celestial Heights** |
-| <img src="screenshots/sleep.gif" width="384" alt="Hana falls asleep in midair and her dream runs on without her"> | <img src="screenshots/flight.gif" width="384" alt="Hana flies at the giant cat on a star"> |
-| Fall asleep, even in midair, and play on as your own dream. Your shadow follows. | A shoot 'em up. Try not to wake her. |
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><b>Glass Orchard</b><br><img src="screenshots/orchard.gif" width="100%" alt="Hana drops past the waking giant cat and climbs back up"><br>Meow to swap gold and silver ledges. Don't leave her awake for long, she shoots a laser.</td>
+    <td width="50%" align="center" valign="top"><b>Eternal Catacombs</b><br><img src="screenshots/catacombs.gif" width="100%" alt="Hana puts out the torches and crosses a dark crypt"><br>Now the meow puts out the torches. Stay in one spot in the dark and a paw comes down for you.</td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><b>Beyond the Sleep</b><br><img src="screenshots/sleep.gif" width="100%" alt="Hana falls asleep in midair and her dream runs on without her"><br>Fall asleep, even in midair, and play on as your own dream. Your shadow follows.</td>
+    <td width="50%" align="center" valign="top"><b>Celestial Heights</b><br><img src="screenshots/flight.gif" width="100%" alt="Hana flies at the giant cat on a star"><br>A shoot 'em up. Try not to wake her.</td>
+  </tr>
+</table>
 
 ## How to play
 
