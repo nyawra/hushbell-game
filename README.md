@@ -18,7 +18,7 @@ Hushbell is a precision platformer made in PICO-8. You are Hana. The mountain be
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top"><b>Glass Orchard</b><br><img src="screenshots/orchard.gif" width="100%" alt="Hana drops past the waking giant cat and climbs back up"><br>Meow to swap gold and silver ledges. Don't leave her awake for long, she shoots a laser.</td>
+    <td width="50%" align="center" valign="top"><b>Glass Orchard</b><br><img src="screenshots/orchard.gif" width="100%" alt="Hana drops past the waking giant cat and climbs back up"><br>Meow to swap gold and silver ledges. Don't leave her awake for long: she shoots a laser, or meows you into a wall.</td>
     <td width="50%" align="center" valign="top"><b>Eternal Catacombs</b><br><img src="screenshots/catacombs.gif" width="100%" alt="Hana puts out the torches and crosses a dark crypt"><br>Now the meow puts out the torches. Stay in one spot in the dark and a paw comes down for you.</td>
   </tr>
   <tr>
